@@ -55,13 +55,13 @@ You can also open the command palette with <kbd>⌘</kbd> <kbd>K</kbd> on macOS 
 
 ## On the reef
 
-![Four fish in the foreground of a new chat, with sunlight reaching across the sidebar](media/aquarium.jpg)
+![Four fish swim beside six agents and recent conversations in the Chats sidebar](media/aquarium.jpg)
 
 - **Hover over a fish** to see its agent’s name. To keep names visible, run **Aquarium: Toggle agent names** in the command palette.
 - **Send a message.** The working fish glows, swims faster and leaves a wake. It settles back down when the reply finishes or you stop it.
-- **Keep an eye on the school.** Up to three fish [swim beside a wide chat](media/conversation.jpg). When space is tight they move below the composer, out of the way of your messages.
+- **Keep an eye on the school.** Up to three fish [swim beside a wide chat](media/conversation.jpg). Open the Chats sidebar or narrow the window and the fish [move below the composer](media/compact.jpg) when space gets tight.
 
-| [![A working fish beside a dark conversation](media/working.jpg)](media/working.jpg) | [![Coral and light around a conversation in light mode](media/light.jpg)](media/light.jpg) |
+| [![A working fish beside a dark conversation](media/working.jpg)](media/working.jpg) | [![Finn answers a question about reef photography in light mode with recent chats visible](media/light.jpg)](media/light.jpg) |
 |:---:|:---:|
 | **Dark** · A glow beside the chat | **Light** · Sunlight through the water |
 
@@ -72,7 +72,7 @@ The reef brings up to four fish into the foreground. Your focused agent gets fir
 
 Open **Aquarium → All agents** to search by name or profile ID. Pick a result to edit its fish. If Desktop exposes multiple connections, you can browse their reefs without switching chats.
 
-![Searchable profiles with activity labels and pinned fish](media/agents.jpg)
+![Six searchable profiles with activity labels and pinned fish](media/agents.jpg)
 
 </details>
 
@@ -80,7 +80,7 @@ Open **Aquarium → All agents** to search by name or profile ID. Pick a result 
 
 Click a fish or run **Aquarium: Edit fish** in the command palette. The default profile starts as a gold veiltail. Try an angelfish, a clownfish or a neon tetra, then give it your own colours, markings and fins.
 
-[![Fish studio with a live preview of a pink clownfish, colour swatches and controls for size and movement](media/studio.jpg)](media/studio.jpg)
+[![Fish studio with a live preview of Pearl as a pink clownfish, colour swatches and controls for size and movement](media/studio.jpg)](media/studio.jpg)
 
 Choose how it swims, adjust its size or **Pin to foreground**. Fish scale to fit the available space. Desktop saves changes as you go, separately for each profile and connection. **Reset fish** restores just the selected fish.
 
