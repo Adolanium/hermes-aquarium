@@ -1,0 +1,11 @@
+name: hermes-aquarium
+version: "0.1.0"
+description: "Aquarium for Hermes Desktop. A living reef with a fish for each agent profile."
+author: Adolanium
+manifest_version: 1
+kind: standalone
+requires_hermes: ">=1.0.0"
+provides_tools: []
+provides_hooks: []
+provides_middleware: []
+requires_env: []
