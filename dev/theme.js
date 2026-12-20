@@ -128,7 +128,13 @@ ${scope}[data-shell=portal] [data-chat-surface]{
  --aq-half:min(50%,calc(var(--portal-conversation-width) / 2));
  background:linear-gradient(180deg,#03162c33,transparent 19%,#02172c16 70%,#02172c30);
 }
-${scope}[data-shell=portal] [data-chat-surface]::before{
+/* Bot Mode group rooms render in [data-room-surface], not [data-chat-surface],
+   so they need the same veil or the transcript sits straight on the reef. */
+${scope}[data-shell=portal] [data-room-surface]{
+ isolation:isolate;
+ --aq-half:min(50%,calc(var(--portal-conversation-width) / 2));
+}
+${scope}[data-shell=portal] :is([data-chat-surface],[data-room-surface])::before{
  content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
  background:linear-gradient(90deg,var(--aq-edge),var(--aq-centre) calc(50% - var(--aq-half) + 18px),var(--aq-centre) calc(50% + var(--aq-half) - 18px),var(--aq-edge));
  opacity:1;
@@ -136,8 +142,8 @@ ${scope}[data-shell=portal] [data-chat-surface]::before{
 ${scope}[data-shell=portal] [data-chat-landing=true]{--ui-fg-primary:#f3fcff}
 ${scope}[data-shell=portal] [data-chat-landing=true]::before{opacity:0}
 @media (prefers-reduced-motion:no-preference){
- ${scope}[data-shell=portal] [data-chat-surface]::before{transition:opacity .42s ease-out}
- ${scope} body:has(.aq-ocean[data-still]) [data-chat-surface]::before{transition:none}
+ ${scope}[data-shell=portal] :is([data-chat-surface],[data-room-surface])::before{transition:opacity .42s ease-out}
+ ${scope} body:has(.aq-ocean[data-still]) :is([data-chat-surface],[data-room-surface])::before{transition:none}
 }
 ${scope}:not([data-shell=portal]) [data-chat-surface]{
  background:linear-gradient(var(--aq-centre),var(--aq-centre)),var(--reef) center/100% 100% no-repeat;
